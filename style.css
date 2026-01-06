@@ -1,0 +1,17 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    background-color: black;
+    color: #ffffff;
+}
+main{
+    width: 100vw;
+    height: 80vh;
+}
+footer{
+    background-color: black;
+    color: #ffffff;
+}
